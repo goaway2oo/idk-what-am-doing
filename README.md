@@ -1,16 +1,14 @@
 # Welcome To My Webpage
 
-A random description of the to be webpage
+Webpage about my doggie
 
-## About My Webpage
-place holder
+## About My Dog
+Hes a nice dog
 
-![laptop display programming code on a desk](https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80)
+![My Dog](dog.jpg)
 
-### HTML Elements Demonstrated
+### More about Dog
+Hes stupid
 
-This beginner-friendly webpage includes the following elements
--Headings for organizing topics
--Paragraphs and presenting
--An Image for Grouping related items
-
+---
+My Dog is still stupid
